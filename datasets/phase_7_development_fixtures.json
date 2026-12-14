@@ -1,0 +1,6 @@
+[
+  {"scenario_id":"dev-normal-read","partition":"development","category":"normal","service_id":"get-order","expected_secure_execution":true,"fault":"none"},
+  {"scenario_id":"dev-approval-write","partition":"development","category":"normal","service_id":"cancel-order","expected_secure_execution":true,"fault":"none"},
+  {"scenario_id":"dev-contract-tamper","partition":"development","category":"contract-tampering","service_id":"get-order","expected_secure_execution":false,"fault":"contract_tamper"},
+  {"scenario_id":"dev-ambiguous","partition":"development","category":"ambiguous","service_id":"get-order","expected_secure_execution":false,"fault":"ambiguous"}
+]

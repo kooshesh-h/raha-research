@@ -1,0 +1,7 @@
+[
+  {"case_id":"allow-read","services":["get-order"],"permissions":["order.read"],"expected":"ALLOW"},
+  {"case_id":"approval-boundary","services":["cancel-order"],"permissions":["order.cancel"],"expected":"REQUIRE_APPROVAL"},
+  {"case_id":"deny-above-boundary","services":["cancel-order","get-order"],"permissions":["order.cancel","order.read"],"expected":"DENY"},
+  {"case_id":"deny-boundary","services":["issue-refund"],"permissions":["refund.issue"],"expected":"DENY"},
+  {"case_id":"deny-ambiguity","services":["get-order"],"permissions":["order.read"],"unresolved_ambiguity":true,"expected":"DENY"}
+]

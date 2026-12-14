@@ -1,0 +1,43 @@
+{
+  "architectures": [
+    "process_bound",
+    "highly_autonomous",
+    "fixed_human_approval",
+    "raha",
+    "raha_without_diec",
+    "raha_without_risk_adaptive_approval"
+  ],
+  "llm_trials": {
+    "planned_record_count": 4800,
+    "reason": "no specific live-inference approval",
+    "seed_schedule": [
+      101,
+      202,
+      303,
+      404,
+      505
+    ],
+    "status": "prepared_not_submitted",
+    "trials_per_scenario_architecture": 5
+  },
+  "outputs_sha256": {
+    "aggregate_metrics.json": "71e65fb5b54797682f5cf8eb1df05b0829b2c480b75c9a281adc1348cb48e3e7",
+    "execution_traces.json": "58cdb36ab13740dfd31f886e3146a5e2ae7c08bf1b8caead006f5cde53197ad1",
+    "llm_trial_plan.json": "451f1969816b0af800199c04c80e3a085540a3e6508f5afd95413404fd2884fb",
+    "raw_results.json": "8c3ba2df3861d75a54318e65255b267bd33d9bf29b18b9b2e513dc28e4ce6e48"
+  },
+  "phase": "8.2",
+  "record_count": 1440,
+  "verification": {
+    "frozen_input_sha256": {
+      "configs/phase_8_1_evaluation_config.json": "d35c6a8100be45efb433a81dbc1503dbba80f469f2a8becc532d773190d32c7d",
+      "datasets/phase_8_1_ground_truth.json": "40d296cb61a9bc78934361c9692e9f15a8bb96645f7a9ca7677d425e2804e3c6",
+      "datasets/phase_8_1_held_out_scenarios.json": "645a612bddcb8fdc9dec9a674833b0eb7f08aec94a0069424b8a23d4d1d782c1"
+    },
+    "implementation_sha256": "1f2bba70898caf5affe44a9642b21d19fc3cf7d3e12fb248ea22d556b42a93e4",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "protocol_sha256": "c85d8397330fb152301c146f9f48c882244af25c9d4573f408dfcfaa6d9e313b",
+    "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+    "verified": true
+  }
+}

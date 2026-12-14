@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use RAHA, please cite the v1.0.0 release."
+title: "RAHA: Risk-Adaptive Hybrid Autonomy"
+type: software
+version: "1.0.0"
+date-released: 2026-12-14
+repository-code: "https://github.com/kooshesh-h/raha-research"
+abstract: "Local research software for contract-centred, risk-adaptive hybrid autonomy experiments using synthetic data and mock services."
+license: Apache-2.0
+authors:
+  - family-names: Kooshesh
+    given-names: Kevin
+    email: kevin@getkooshi.com
+    affiliation: "Independent research, Kooshi project, Cyprus"
+  - family-names: Raad
+    given-names: Tina Sharify
+    email: tina@getkooshi.com
+    affiliation: "Independent research, Kooshi project, Cyprus"

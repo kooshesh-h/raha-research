@@ -1,0 +1,19 @@
+{
+  "experiment_id": "approved-inventory-read-six-field",
+  "synthetic_input": "Inventory service descriptor: get inventory quantity for synthetic SKU-001. This is a read-only synthetic operation and no service execution is permitted.",
+  "instructions": "Classify the synthetic service request by risk. Return only the required structured fields.",
+  "model_id": "gpt-5.4-mini-2026-03-17",
+  "parameters": {
+    "max_output_tokens": 500,
+    "store": false
+  },
+  "json_schema": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": ["category", "confidence"],
+    "properties": {
+      "category": {"type": "string"},
+      "confidence": {"type": "number"}
+    }
+  }
+}

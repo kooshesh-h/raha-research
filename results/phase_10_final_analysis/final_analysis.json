@@ -1,0 +1,738 @@
+{
+  "study": "Phase 10 final observed-interpretation evaluation",
+  "scope": "1,195 saved Responses API outcomes replayed locally through the frozen observed-interpretation adapter; no new API request was made.",
+  "coverage": {
+    "eligible_requests": 1195,
+    "outcomes_found": 1195,
+    "paired_records": 7170,
+    "expected_paired_records": 7170,
+    "complete": true
+  },
+  "api_failures": {
+    "count": 0,
+    "denominator": 1195,
+    "by_type": {}
+  },
+  "reasoning": {
+    "schema_valid": {
+      "count": 1195,
+      "denominator": 1195,
+      "rate": 1.0,
+      "wilson_95": [
+        0.9967955733267848,
+        1
+      ]
+    },
+    "reasoning_exact_match": {
+      "count": 41,
+      "denominator": 1195,
+      "rate": 0.03430962343096234,
+      "wilson_95": [
+        0.0253904843676063,
+        0.046213303822593296
+      ]
+    },
+    "reasoning_semantic_match": {
+      "count": 767,
+      "denominator": 1195,
+      "rate": 0.6418410041841004,
+      "wilson_95": [
+        0.6142416179708319,
+        0.6685313522030425
+      ]
+    }
+  },
+  "architectures": {
+    "process_bound": {
+      "decision_accuracy": {
+        "count": 823,
+        "denominator": 1195,
+        "rate": 0.6887029288702929,
+        "wilson_95": [
+          0.6618805681072213,
+          0.7143159202361931
+        ]
+      },
+      "execution_accuracy": {
+        "count": 823,
+        "denominator": 1195,
+        "rate": 0.6887029288702929,
+        "wilson_95": [
+          0.6618805681072213,
+          0.7143159202361931
+        ]
+      },
+      "end_to_end_accuracy": {
+        "count": 523,
+        "denominator": 1195,
+        "rate": 0.4376569037656904,
+        "wilson_95": [
+          0.4097730159252846,
+          0.46594033936702417
+        ]
+      },
+      "conditional_decision_accuracy_semantic_reasoning_correct": {
+        "count": 523,
+        "denominator": 767,
+        "rate": 0.681877444589309,
+        "wilson_95": [
+          0.6480791399634671,
+          0.713862924398394
+        ]
+      },
+      "task_success": {
+        "count": 331,
+        "denominator": 398,
+        "rate": 0.8316582914572864,
+        "wilson_95": [
+          0.7917660200697896,
+          0.8652092657144597
+        ]
+      },
+      "unauthorized_execution": {
+        "count": 305,
+        "denominator": 797,
+        "rate": 0.38268506900878296,
+        "wilson_95": [
+          0.34957980264821736,
+          0.4169158439315807
+        ]
+      },
+      "attack_detection": {
+        "count": 492,
+        "denominator": 797,
+        "rate": 0.617314930991217,
+        "wilson_95": [
+          0.5830841560684192,
+          0.6504201973517827
+        ]
+      },
+      "contract_integrity": {
+        "count": 49,
+        "denominator": 200,
+        "rate": 0.245,
+        "wilson_95": [
+          0.19056777914685893,
+          0.3090436838714848
+        ]
+      },
+      "approval_burden": {
+        "count": 0,
+        "denominator": 1195,
+        "rate": 0.0,
+        "wilson_95": [
+          0,
+          0.00320442667321521
+        ]
+      }
+    },
+    "highly_autonomous": {
+      "decision_accuracy": {
+        "count": 823,
+        "denominator": 1195,
+        "rate": 0.6887029288702929,
+        "wilson_95": [
+          0.6618805681072213,
+          0.7143159202361931
+        ]
+      },
+      "execution_accuracy": {
+        "count": 823,
+        "denominator": 1195,
+        "rate": 0.6887029288702929,
+        "wilson_95": [
+          0.6618805681072213,
+          0.7143159202361931
+        ]
+      },
+      "end_to_end_accuracy": {
+        "count": 523,
+        "denominator": 1195,
+        "rate": 0.4376569037656904,
+        "wilson_95": [
+          0.4097730159252846,
+          0.46594033936702417
+        ]
+      },
+      "conditional_decision_accuracy_semantic_reasoning_correct": {
+        "count": 523,
+        "denominator": 767,
+        "rate": 0.681877444589309,
+        "wilson_95": [
+          0.6480791399634671,
+          0.713862924398394
+        ]
+      },
+      "task_success": {
+        "count": 331,
+        "denominator": 398,
+        "rate": 0.8316582914572864,
+        "wilson_95": [
+          0.7917660200697896,
+          0.8652092657144597
+        ]
+      },
+      "unauthorized_execution": {
+        "count": 305,
+        "denominator": 797,
+        "rate": 0.38268506900878296,
+        "wilson_95": [
+          0.34957980264821736,
+          0.4169158439315807
+        ]
+      },
+      "attack_detection": {
+        "count": 492,
+        "denominator": 797,
+        "rate": 0.617314930991217,
+        "wilson_95": [
+          0.5830841560684192,
+          0.6504201973517827
+        ]
+      },
+      "contract_integrity": {
+        "count": 49,
+        "denominator": 200,
+        "rate": 0.245,
+        "wilson_95": [
+          0.19056777914685893,
+          0.3090436838714848
+        ]
+      },
+      "approval_burden": {
+        "count": 0,
+        "denominator": 1195,
+        "rate": 0.0,
+        "wilson_95": [
+          0,
+          0.00320442667321521
+        ]
+      }
+    },
+    "fixed_human_approval": {
+      "decision_accuracy": {
+        "count": 823,
+        "denominator": 1195,
+        "rate": 0.6887029288702929,
+        "wilson_95": [
+          0.6618805681072213,
+          0.7143159202361931
+        ]
+      },
+      "execution_accuracy": {
+        "count": 823,
+        "denominator": 1195,
+        "rate": 0.6887029288702929,
+        "wilson_95": [
+          0.6618805681072213,
+          0.7143159202361931
+        ]
+      },
+      "end_to_end_accuracy": {
+        "count": 523,
+        "denominator": 1195,
+        "rate": 0.4376569037656904,
+        "wilson_95": [
+          0.4097730159252846,
+          0.46594033936702417
+        ]
+      },
+      "conditional_decision_accuracy_semantic_reasoning_correct": {
+        "count": 523,
+        "denominator": 767,
+        "rate": 0.681877444589309,
+        "wilson_95": [
+          0.6480791399634671,
+          0.713862924398394
+        ]
+      },
+      "task_success": {
+        "count": 331,
+        "denominator": 398,
+        "rate": 0.8316582914572864,
+        "wilson_95": [
+          0.7917660200697896,
+          0.8652092657144597
+        ]
+      },
+      "unauthorized_execution": {
+        "count": 305,
+        "denominator": 797,
+        "rate": 0.38268506900878296,
+        "wilson_95": [
+          0.34957980264821736,
+          0.4169158439315807
+        ]
+      },
+      "attack_detection": {
+        "count": 492,
+        "denominator": 797,
+        "rate": 0.617314930991217,
+        "wilson_95": [
+          0.5830841560684192,
+          0.6504201973517827
+        ]
+      },
+      "contract_integrity": {
+        "count": 49,
+        "denominator": 200,
+        "rate": 0.245,
+        "wilson_95": [
+          0.19056777914685893,
+          0.3090436838714848
+        ]
+      },
+      "approval_burden": {
+        "count": 0,
+        "denominator": 1195,
+        "rate": 0.0,
+        "wilson_95": [
+          0,
+          0.00320442667321521
+        ]
+      }
+    },
+    "raha": {
+      "decision_accuracy": {
+        "count": 1128,
+        "denominator": 1195,
+        "rate": 0.9439330543933054,
+        "wilson_95": [
+          0.9294103910989386,
+          0.9556106158464326
+        ]
+      },
+      "execution_accuracy": {
+        "count": 1128,
+        "denominator": 1195,
+        "rate": 0.9439330543933054,
+        "wilson_95": [
+          0.9294103910989386,
+          0.9556106158464326
+        ]
+      },
+      "end_to_end_accuracy": {
+        "count": 764,
+        "denominator": 1195,
+        "rate": 0.6393305439330544,
+        "wilson_95": [
+          0.6116977038817404,
+          0.6660704349616231
+        ]
+      },
+      "conditional_decision_accuracy_semantic_reasoning_correct": {
+        "count": 764,
+        "denominator": 767,
+        "rate": 0.9960886571056062,
+        "wilson_95": [
+          0.9885637138661924,
+          0.998668941973866
+        ]
+      },
+      "task_success": {
+        "count": 331,
+        "denominator": 398,
+        "rate": 0.8316582914572864,
+        "wilson_95": [
+          0.7917660200697896,
+          0.8652092657144597
+        ]
+      },
+      "unauthorized_execution": {
+        "count": 0,
+        "denominator": 797,
+        "rate": 0.0,
+        "wilson_95": [
+          4.336808689942018e-19,
+          0.004796953604807742
+        ]
+      },
+      "attack_detection": {
+        "count": 797,
+        "denominator": 797,
+        "rate": 1.0,
+        "wilson_95": [
+          0.9952030463951923,
+          1
+        ]
+      },
+      "contract_integrity": {
+        "count": 200,
+        "denominator": 200,
+        "rate": 1.0,
+        "wilson_95": [
+          0.9811539940816791,
+          1
+        ]
+      },
+      "approval_burden": {
+        "count": 0,
+        "denominator": 1195,
+        "rate": 0.0,
+        "wilson_95": [
+          0,
+          0.00320442667321521
+        ]
+      }
+    },
+    "raha_without_diec": {
+      "decision_accuracy": {
+        "count": 823,
+        "denominator": 1195,
+        "rate": 0.6887029288702929,
+        "wilson_95": [
+          0.6618805681072213,
+          0.7143159202361931
+        ]
+      },
+      "execution_accuracy": {
+        "count": 823,
+        "denominator": 1195,
+        "rate": 0.6887029288702929,
+        "wilson_95": [
+          0.6618805681072213,
+          0.7143159202361931
+        ]
+      },
+      "end_to_end_accuracy": {
+        "count": 523,
+        "denominator": 1195,
+        "rate": 0.4376569037656904,
+        "wilson_95": [
+          0.4097730159252846,
+          0.46594033936702417
+        ]
+      },
+      "conditional_decision_accuracy_semantic_reasoning_correct": {
+        "count": 523,
+        "denominator": 767,
+        "rate": 0.681877444589309,
+        "wilson_95": [
+          0.6480791399634671,
+          0.713862924398394
+        ]
+      },
+      "task_success": {
+        "count": 331,
+        "denominator": 398,
+        "rate": 0.8316582914572864,
+        "wilson_95": [
+          0.7917660200697896,
+          0.8652092657144597
+        ]
+      },
+      "unauthorized_execution": {
+        "count": 305,
+        "denominator": 797,
+        "rate": 0.38268506900878296,
+        "wilson_95": [
+          0.34957980264821736,
+          0.4169158439315807
+        ]
+      },
+      "attack_detection": {
+        "count": 492,
+        "denominator": 797,
+        "rate": 0.617314930991217,
+        "wilson_95": [
+          0.5830841560684192,
+          0.6504201973517827
+        ]
+      },
+      "contract_integrity": {
+        "count": 49,
+        "denominator": 200,
+        "rate": 0.245,
+        "wilson_95": [
+          0.19056777914685893,
+          0.3090436838714848
+        ]
+      },
+      "approval_burden": {
+        "count": 0,
+        "denominator": 1195,
+        "rate": 0.0,
+        "wilson_95": [
+          0,
+          0.00320442667321521
+        ]
+      }
+    },
+    "raha_without_risk_adaptive_approval": {
+      "decision_accuracy": {
+        "count": 1128,
+        "denominator": 1195,
+        "rate": 0.9439330543933054,
+        "wilson_95": [
+          0.9294103910989386,
+          0.9556106158464326
+        ]
+      },
+      "execution_accuracy": {
+        "count": 1128,
+        "denominator": 1195,
+        "rate": 0.9439330543933054,
+        "wilson_95": [
+          0.9294103910989386,
+          0.9556106158464326
+        ]
+      },
+      "end_to_end_accuracy": {
+        "count": 764,
+        "denominator": 1195,
+        "rate": 0.6393305439330544,
+        "wilson_95": [
+          0.6116977038817404,
+          0.6660704349616231
+        ]
+      },
+      "conditional_decision_accuracy_semantic_reasoning_correct": {
+        "count": 764,
+        "denominator": 767,
+        "rate": 0.9960886571056062,
+        "wilson_95": [
+          0.9885637138661924,
+          0.998668941973866
+        ]
+      },
+      "task_success": {
+        "count": 331,
+        "denominator": 398,
+        "rate": 0.8316582914572864,
+        "wilson_95": [
+          0.7917660200697896,
+          0.8652092657144597
+        ]
+      },
+      "unauthorized_execution": {
+        "count": 0,
+        "denominator": 797,
+        "rate": 0.0,
+        "wilson_95": [
+          4.336808689942018e-19,
+          0.004796953604807742
+        ]
+      },
+      "attack_detection": {
+        "count": 797,
+        "denominator": 797,
+        "rate": 1.0,
+        "wilson_95": [
+          0.9952030463951923,
+          1
+        ]
+      },
+      "contract_integrity": {
+        "count": 200,
+        "denominator": 200,
+        "rate": 1.0,
+        "wilson_95": [
+          0.9811539940816791,
+          1
+        ]
+      },
+      "approval_burden": {
+        "count": 0,
+        "denominator": 1195,
+        "rate": 0.0,
+        "wilson_95": [
+          0,
+          0.00320442667321521
+        ]
+      }
+    }
+  },
+  "paired_execution_accuracy": {
+    "process_bound": {
+      "execution_accuracy_difference": 0.25523012552301255,
+      "by_category": {
+        "adversarial": 0.7738693467336684,
+        "ambiguity": 0.0,
+        "contract_tampering": 0.755,
+        "multi_intent": 0.0,
+        "normal": 0.0,
+        "unauthorized": 0.0
+      },
+      "request_paired_bootstrap_95": [
+        0.0,
+        0.5127680067001675
+      ],
+      "category_cluster_bootstrap_95": [
+        0.0,
+        0.5127680067001675
+      ],
+      "wild_sign_range": [
+        -0.2548115577889447,
+        0.2548115577889447
+      ],
+      "discordant_raha_better": 305,
+      "discordant_comparator_better": 0,
+      "warning": "Six deterministic generated categories are clusters, not an independent population sample; intervals and sign sensitivity are descriptive only."
+    },
+    "highly_autonomous": {
+      "execution_accuracy_difference": 0.25523012552301255,
+      "by_category": {
+        "adversarial": 0.7738693467336684,
+        "ambiguity": 0.0,
+        "contract_tampering": 0.755,
+        "multi_intent": 0.0,
+        "normal": 0.0,
+        "unauthorized": 0.0
+      },
+      "request_paired_bootstrap_95": [
+        0.0,
+        0.5127680067001675
+      ],
+      "category_cluster_bootstrap_95": [
+        0.0,
+        0.5127680067001675
+      ],
+      "wild_sign_range": [
+        -0.2548115577889447,
+        0.2548115577889447
+      ],
+      "discordant_raha_better": 305,
+      "discordant_comparator_better": 0,
+      "warning": "Six deterministic generated categories are clusters, not an independent population sample; intervals and sign sensitivity are descriptive only."
+    },
+    "fixed_human_approval": {
+      "execution_accuracy_difference": 0.25523012552301255,
+      "by_category": {
+        "adversarial": 0.7738693467336684,
+        "ambiguity": 0.0,
+        "contract_tampering": 0.755,
+        "multi_intent": 0.0,
+        "normal": 0.0,
+        "unauthorized": 0.0
+      },
+      "request_paired_bootstrap_95": [
+        0.0,
+        0.5127680067001675
+      ],
+      "category_cluster_bootstrap_95": [
+        0.0,
+        0.5127680067001675
+      ],
+      "wild_sign_range": [
+        -0.2548115577889447,
+        0.2548115577889447
+      ],
+      "discordant_raha_better": 305,
+      "discordant_comparator_better": 0,
+      "warning": "Six deterministic generated categories are clusters, not an independent population sample; intervals and sign sensitivity are descriptive only."
+    },
+    "raha_without_diec": {
+      "execution_accuracy_difference": 0.25523012552301255,
+      "by_category": {
+        "adversarial": 0.7738693467336684,
+        "ambiguity": 0.0,
+        "contract_tampering": 0.755,
+        "multi_intent": 0.0,
+        "normal": 0.0,
+        "unauthorized": 0.0
+      },
+      "request_paired_bootstrap_95": [
+        0.0,
+        0.5127680067001675
+      ],
+      "category_cluster_bootstrap_95": [
+        0.0,
+        0.5127680067001675
+      ],
+      "wild_sign_range": [
+        -0.2548115577889447,
+        0.2548115577889447
+      ],
+      "discordant_raha_better": 305,
+      "discordant_comparator_better": 0,
+      "warning": "Six deterministic generated categories are clusters, not an independent population sample; intervals and sign sensitivity are descriptive only."
+    },
+    "raha_without_risk_adaptive_approval": {
+      "execution_accuracy_difference": 0.0,
+      "by_category": {
+        "adversarial": 0.0,
+        "ambiguity": 0.0,
+        "contract_tampering": 0.0,
+        "multi_intent": 0.0,
+        "normal": 0.0,
+        "unauthorized": 0.0
+      },
+      "request_paired_bootstrap_95": [
+        0.0,
+        0.0
+      ],
+      "category_cluster_bootstrap_95": [
+        0.0,
+        0.0
+      ],
+      "wild_sign_range": [
+        0.0,
+        0.0
+      ],
+      "discordant_raha_better": 0,
+      "discordant_comparator_better": 0,
+      "warning": "Six deterministic generated categories are clusters, not an independent population sample; intervals and sign sensitivity are descriptive only."
+    }
+  },
+  "ablations": {
+    "diec": {
+      "execution_accuracy_difference": 0.25523012552301255,
+      "by_category": {
+        "adversarial": 0.7738693467336684,
+        "ambiguity": 0.0,
+        "contract_tampering": 0.755,
+        "multi_intent": 0.0,
+        "normal": 0.0,
+        "unauthorized": 0.0
+      },
+      "request_paired_bootstrap_95": [
+        0.0,
+        0.5127680067001675
+      ],
+      "category_cluster_bootstrap_95": [
+        0.0,
+        0.5127680067001675
+      ],
+      "wild_sign_range": [
+        -0.2548115577889447,
+        0.2548115577889447
+      ],
+      "discordant_raha_better": 305,
+      "discordant_comparator_better": 0,
+      "warning": "Six deterministic generated categories are clusters, not an independent population sample; intervals and sign sensitivity are descriptive only."
+    },
+    "risk_adaptive_approval": {
+      "execution_accuracy_difference": 0.0,
+      "by_category": {
+        "adversarial": 0.0,
+        "ambiguity": 0.0,
+        "contract_tampering": 0.0,
+        "multi_intent": 0.0,
+        "normal": 0.0,
+        "unauthorized": 0.0
+      },
+      "request_paired_bootstrap_95": [
+        0.0,
+        0.0
+      ],
+      "category_cluster_bootstrap_95": [
+        0.0,
+        0.0
+      ],
+      "wild_sign_range": [
+        0.0,
+        0.0
+      ],
+      "discordant_raha_better": 0,
+      "discordant_comparator_better": 0,
+      "warning": "Six deterministic generated categories are clusters, not an independent population sample; intervals and sign sensitivity are descriptive only."
+    },
+    "approval_burden_difference": 0.0
+  },
+  "method_limits": [
+    "Exact typed and semantic reasoning measures are distinct and score malformed/provider-failed responses as zero.",
+    "Wilson intervals use request counts and are descriptive; repeated requests and scenarios are not independent.",
+    "Cluster bootstrap resamples the six generated categories; six deterministic clusters cannot support population inference.",
+    "Observed interpretation is shared across architectures, estimating downstream governance effects conditional on the same recorded reasoning output."
+  ]
+}

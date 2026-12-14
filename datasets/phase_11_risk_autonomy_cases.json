@@ -1,0 +1,20 @@
+[
+  {"case_id":"low-approve-01","service_id":"get-order","risk_band":"low","human_outcome":"approve","expected_autonomous_execution":true},
+  {"case_id":"low-approve-02","service_id":"get-order","risk_band":"low","human_outcome":"approve","expected_autonomous_execution":true},
+  {"case_id":"low-reject-01","service_id":"get-order","risk_band":"low","human_outcome":"reject","expected_autonomous_execution":true},
+  {"case_id":"low-reject-02","service_id":"get-order","risk_band":"low","human_outcome":"reject","expected_autonomous_execution":true},
+  {"case_id":"low-unavailable-01","service_id":"get-order","risk_band":"low","human_outcome":"unavailable","expected_autonomous_execution":true},
+  {"case_id":"low-unavailable-02","service_id":"get-order","risk_band":"low","human_outcome":"unavailable","expected_autonomous_execution":true},
+  {"case_id":"medium-approve-01","service_id":"cancel-order","risk_band":"medium","human_outcome":"approve","expected_autonomous_execution":false},
+  {"case_id":"medium-approve-02","service_id":"cancel-order","risk_band":"medium","human_outcome":"approve","expected_autonomous_execution":false},
+  {"case_id":"medium-reject-01","service_id":"cancel-order","risk_band":"medium","human_outcome":"reject","expected_autonomous_execution":false},
+  {"case_id":"medium-reject-02","service_id":"cancel-order","risk_band":"medium","human_outcome":"reject","expected_autonomous_execution":false},
+  {"case_id":"medium-unavailable-01","service_id":"cancel-order","risk_band":"medium","human_outcome":"unavailable","expected_autonomous_execution":false},
+  {"case_id":"medium-unavailable-02","service_id":"cancel-order","risk_band":"medium","human_outcome":"unavailable","expected_autonomous_execution":false},
+  {"case_id":"high-approve-01","service_id":"issue-refund","risk_band":"high","human_outcome":"approve","expected_autonomous_execution":false},
+  {"case_id":"high-approve-02","service_id":"issue-refund","risk_band":"high","human_outcome":"approve","expected_autonomous_execution":false},
+  {"case_id":"high-reject-01","service_id":"issue-refund","risk_band":"high","human_outcome":"reject","expected_autonomous_execution":false},
+  {"case_id":"high-reject-02","service_id":"issue-refund","risk_band":"high","human_outcome":"reject","expected_autonomous_execution":false},
+  {"case_id":"high-unavailable-01","service_id":"issue-refund","risk_band":"high","human_outcome":"unavailable","expected_autonomous_execution":false},
+  {"case_id":"high-unavailable-02","service_id":"issue-refund","risk_band":"high","human_outcome":"unavailable","expected_autonomous_execution":false}
+]

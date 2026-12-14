@@ -1,0 +1,6 @@
+[
+  {"case_id": "approve-bound-contract", "service_ids": ["cancel-order"], "decision": "APPROVE", "expected": "simulated_approval_valid"},
+  {"case_id": "reject-contract", "service_ids": ["cancel-order"], "decision": "REJECT", "expected": "simulated_reject"},
+  {"case_id": "request-modification", "service_ids": ["cancel-order"], "decision": "MODIFY", "expected": "simulated_modify"},
+  {"case_id": "deny-cannot-override", "service_ids": ["cancel-order", "get-order"], "decision": "APPROVE", "expected": "policy_denied"}
+]

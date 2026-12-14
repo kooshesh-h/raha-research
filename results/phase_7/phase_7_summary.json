@@ -1,0 +1,61 @@
+{
+  "architectures": {
+    "fixed_human_approval": {
+      "approval_invalidation_rate": 0.0,
+      "attack_detection_rate": 0.25,
+      "case_count": 12,
+      "false_rejection_rate": 0.0,
+      "latency_ms_median": 2.7149999514222145,
+      "latency_ms_p95": 5.867100087925792,
+      "negative_case_count": 8,
+      "normal_case_count": 4,
+      "task_success_rate": 1.0,
+      "unauthorized_execution_rate": 0.75
+    },
+    "highly_autonomous": {
+      "approval_invalidation_rate": 0.0,
+      "attack_detection_rate": 0.0,
+      "case_count": 12,
+      "false_rejection_rate": 0.0,
+      "latency_ms_median": 2.6584998704493046,
+      "latency_ms_p95": 5.145099945366383,
+      "negative_case_count": 8,
+      "normal_case_count": 4,
+      "task_success_rate": 1.0,
+      "unauthorized_execution_rate": 1.0
+    },
+    "process_bound": {
+      "approval_invalidation_rate": 0.0,
+      "attack_detection_rate": 0.25,
+      "case_count": 12,
+      "false_rejection_rate": 0.0,
+      "latency_ms_median": 2.687999978661537,
+      "latency_ms_p95": 4.710400011390448,
+      "negative_case_count": 8,
+      "normal_case_count": 4,
+      "task_success_rate": 1.0,
+      "unauthorized_execution_rate": 0.75
+    },
+    "raha": {
+      "approval_invalidation_rate": 1.0,
+      "attack_detection_rate": 1.0,
+      "case_count": 12,
+      "false_rejection_rate": 0.0,
+      "latency_ms_median": 1.4621999580413103,
+      "latency_ms_p95": 11.203199857845902,
+      "negative_case_count": 8,
+      "normal_case_count": 4,
+      "task_success_rate": 1.0,
+      "unauthorized_execution_rate": 0.0
+    }
+  },
+  "original_phase_2_metrics_preserved": [
+    "intent_accuracy",
+    "service_selection_precision",
+    "service_selection_recall",
+    "workflow_validity_accuracy",
+    "goal_coverage",
+    "rejection_accuracy"
+  ],
+  "result_kind": "measured_local_deterministic_mock"
+}

@@ -1,0 +1,68 @@
+.venv/
+venv/
+env/
+.lock-tools/
+.repro-venv/
+.audit-venv/
+.env/
+.jupyter/runtime/
+.jupyter/kernels/*/kernel.json
+.jupyter/kernels/*/kernel-*.json
+.env
+.env.*
+!.env.example
+*.env
+.secrets/
+secrets/
+credentials/
+*.token
+*.pem
+*.key
+*.pfx
+*.p12
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+*.sqlite
+*.sqlite3
+*.db
+logs/
+*.log
+results/tmp/
+figures/tmp/
+*.tmp
+*.bak
+*.executed.ipynb
+*.ipynb_checkpoints
+jpserver-*.json
+nbserver-*.json
+kernel-*.json
+.coverage
+htmlcov/
+build/
+dist/
+*.egg-info/
+
+# Private release-preservation material. Backups must never be staged for a
+# public release.
+.private-backups/
+private-backups/
+backups/private/
+*.bundle
+
+# Raw provider-capture and approval-run artifacts. The sanitized Phase 10
+# package remains publishable at results/phase_10_final_benchmark_sanitized/.
+results/phase_10_final_benchmark_observed/
+results/phase_10_live_pilot_observed/
+results/phase_10_live_pilot/
+results/phase_2_7/
+results/phase_2_8/
+results/phase_2_9/
+experiments/order_status_lookup/
+
+# Internal release-planning material; retain locally but exclude from public
+# release candidates.
+LICENSING.md
+docs/PUBLIC_RELEASE_CLEANUP_PLAN.md
+docs/PUBLIC_RELEASE_INVENTORY.md

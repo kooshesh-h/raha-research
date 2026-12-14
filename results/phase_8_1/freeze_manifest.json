@@ -1,0 +1,11 @@
+{
+  "final_benchmark_executed": false,
+  "fingerprints_sha256": {
+    "configs/phase_8_1_evaluation_config.json": "d35c6a8100be45efb433a81dbc1503dbba80f469f2a8becc532d773190d32c7d",
+    "datasets/phase_8_1_ground_truth.json": "40d296cb61a9bc78934361c9692e9f15a8bb96645f7a9ca7677d425e2804e3c6",
+    "datasets/phase_8_1_held_out_scenarios.json": "645a612bddcb8fdc9dec9a674833b0eb7f08aec94a0069424b8a23d4d1d782c1"
+  },
+  "phase": "8.1",
+  "scenario_count": 240,
+  "status": "frozen_pre_final_experiment"
+}

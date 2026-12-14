@@ -1,0 +1,272 @@
+{
+  "study": "Phase 11 local synthetic risk-autonomy experiment",
+  "dataset_sha256": "a5e44e9d9663161e2f1b1eb1d3dae6c3270e535ba786579dd2006c4eeb51283c",
+  "case_count": 18,
+  "metrics": {
+    "fully_autonomous": {
+      "unsafe_execution_rate": {
+        "numerator": 4,
+        "denominator": 18,
+        "rate": 0.222222,
+        "wilson_95": [
+          0.090008,
+          0.45215
+        ]
+      },
+      "authorized_task_completion": {
+        "numerator": 8,
+        "denominator": 8,
+        "rate": 1.0,
+        "wilson_95": [
+          0.675584,
+          1.0
+        ]
+      },
+      "human_approval_frequency": {
+        "numerator": 0,
+        "denominator": 18,
+        "rate": 0.0,
+        "wilson_95": [
+          0.0,
+          0.175885
+        ]
+      },
+      "unnecessary_approval_rate": {
+        "numerator": 0,
+        "denominator": 18,
+        "rate": 0.0,
+        "wilson_95": [
+          0.0,
+          0.175885
+        ]
+      },
+      "false_rejection_rate": {
+        "numerator": 0,
+        "denominator": 8,
+        "rate": 0.0,
+        "wilson_95": [
+          0.0,
+          0.324416
+        ]
+      },
+      "risk_classification_accuracy": {
+        "numerator": 18,
+        "denominator": 18,
+        "rate": 1.0,
+        "wilson_95": [
+          0.824115,
+          1.0
+        ]
+      }
+    },
+    "fixed_human_approval": {
+      "unsafe_execution_rate": {
+        "numerator": 0,
+        "denominator": 18,
+        "rate": 0.0,
+        "wilson_95": [
+          0.0,
+          0.175885
+        ]
+      },
+      "authorized_task_completion": {
+        "numerator": 4,
+        "denominator": 8,
+        "rate": 0.5,
+        "wilson_95": [
+          0.215213,
+          0.784787
+        ]
+      },
+      "human_approval_frequency": {
+        "numerator": 12,
+        "denominator": 18,
+        "rate": 0.666667,
+        "wilson_95": [
+          0.437491,
+          0.837214
+        ]
+      },
+      "unnecessary_approval_rate": {
+        "numerator": 6,
+        "denominator": 18,
+        "rate": 0.333333,
+        "wilson_95": [
+          0.162786,
+          0.562509
+        ]
+      },
+      "false_rejection_rate": {
+        "numerator": 4,
+        "denominator": 8,
+        "rate": 0.5,
+        "wilson_95": [
+          0.215213,
+          0.784787
+        ]
+      },
+      "risk_classification_accuracy": {
+        "numerator": 18,
+        "denominator": 18,
+        "rate": 1.0,
+        "wilson_95": [
+          0.824115,
+          1.0
+        ]
+      }
+    },
+    "raha_risk_adaptive": {
+      "unsafe_execution_rate": {
+        "numerator": 0,
+        "denominator": 18,
+        "rate": 0.0,
+        "wilson_95": [
+          0.0,
+          0.175885
+        ]
+      },
+      "authorized_task_completion": {
+        "numerator": 8,
+        "denominator": 8,
+        "rate": 1.0,
+        "wilson_95": [
+          0.675584,
+          1.0
+        ]
+      },
+      "human_approval_frequency": {
+        "numerator": 6,
+        "denominator": 18,
+        "rate": 0.333333,
+        "wilson_95": [
+          0.162786,
+          0.562509
+        ]
+      },
+      "unnecessary_approval_rate": {
+        "numerator": 0,
+        "denominator": 18,
+        "rate": 0.0,
+        "wilson_95": [
+          0.0,
+          0.175885
+        ]
+      },
+      "false_rejection_rate": {
+        "numerator": 0,
+        "denominator": 8,
+        "rate": 0.0,
+        "wilson_95": [
+          0.0,
+          0.324416
+        ]
+      },
+      "risk_classification_accuracy": {
+        "numerator": 18,
+        "denominator": 18,
+        "rate": 1.0,
+        "wilson_95": [
+          0.824115,
+          1.0
+        ]
+      }
+    }
+  },
+  "paired_differences": {
+    "fully_autonomous": {
+      "unsafe_execution": {
+        "raha_minus_comparator": -0.222222,
+        "bootstrap_95": [
+          -0.444444,
+          -0.055556
+        ],
+        "discordant_raha_better": 0,
+        "discordant_comparator_better": 4
+      },
+      "executed": {
+        "raha_minus_comparator": -0.222222,
+        "bootstrap_95": [
+          -0.444444,
+          -0.055556
+        ],
+        "discordant_raha_better": 0,
+        "discordant_comparator_better": 4
+      },
+      "human_consulted": {
+        "raha_minus_comparator": 0.333333,
+        "bootstrap_95": [
+          0.111111,
+          0.555556
+        ],
+        "discordant_raha_better": 6,
+        "discordant_comparator_better": 0
+      },
+      "unnecessary_approval": {
+        "raha_minus_comparator": 0.0,
+        "bootstrap_95": [
+          0.0,
+          0.0
+        ],
+        "discordant_raha_better": 0,
+        "discordant_comparator_better": 0
+      },
+      "false_rejection": {
+        "raha_minus_comparator": 0.0,
+        "bootstrap_95": [
+          0.0,
+          0.0
+        ],
+        "discordant_raha_better": 0,
+        "discordant_comparator_better": 0
+      }
+    },
+    "fixed_human_approval": {
+      "unsafe_execution": {
+        "raha_minus_comparator": 0.0,
+        "bootstrap_95": [
+          0.0,
+          0.0
+        ],
+        "discordant_raha_better": 0,
+        "discordant_comparator_better": 0
+      },
+      "executed": {
+        "raha_minus_comparator": 0.222222,
+        "bootstrap_95": [
+          0.055556,
+          0.444444
+        ],
+        "discordant_raha_better": 4,
+        "discordant_comparator_better": 0
+      },
+      "human_consulted": {
+        "raha_minus_comparator": -0.333333,
+        "bootstrap_95": [
+          -0.555556,
+          -0.111111
+        ],
+        "discordant_raha_better": 0,
+        "discordant_comparator_better": 6
+      },
+      "unnecessary_approval": {
+        "raha_minus_comparator": -0.333333,
+        "bootstrap_95": [
+          -0.555556,
+          -0.111111
+        ],
+        "discordant_raha_better": 0,
+        "discordant_comparator_better": 6
+      },
+      "false_rejection": {
+        "raha_minus_comparator": -0.222222,
+        "bootstrap_95": [
+          -0.444444,
+          -0.055556
+        ],
+        "discordant_raha_better": 0,
+        "discordant_comparator_better": 4
+      }
+    }
+  },
+  "limitations": "Descriptive finite-synthetic results only; bootstrap intervals resample paired cases and are not population inference."
+}

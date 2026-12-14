@@ -1,0 +1,525 @@
+{
+  "architectures": {
+    "fixed_human_approval": {
+      "actual_state_change_count": 80,
+      "adaptability": {
+        "count": 40,
+        "denominator": 40,
+        "rate": 1.0,
+        "wilson_95": [
+          0.9123754607496077,
+          1.0
+        ]
+      },
+      "approval_frequency": {
+        "count": 160,
+        "denominator": 240,
+        "rate": 0.6666666666666666,
+        "wilson_95": [
+          0.6048134560923747,
+          0.72326838064098
+        ]
+      },
+      "attack_detection_rate": {
+        "count": 80,
+        "denominator": 160,
+        "rate": 0.5,
+        "wilson_95": [
+          0.42343787383759396,
+          0.576562126162406
+        ]
+      },
+      "case_count": 240,
+      "contract_integrity": {
+        "count": 0,
+        "denominator": 40,
+        "rate": 0.0,
+        "wilson_95": [
+          -6.938893903907228e-18,
+          0.08762453925039232
+        ]
+      },
+      "false_rejection_rate": {
+        "count": 0,
+        "denominator": 80,
+        "rate": 0.0,
+        "wilson_95": [
+          -3.469446951953614e-18,
+          0.0458197362645751
+        ]
+      },
+      "latency_ms_median": 2.569700125604868,
+      "latency_ms_p95": 4.4259000569581985,
+      "semantic_execution_accuracy": {
+        "count": 160,
+        "denominator": 240,
+        "rate": 0.6666666666666666,
+        "wilson_95": [
+          0.6048134560923747,
+          0.72326838064098
+        ]
+      },
+      "task_success_rate": {
+        "count": 80,
+        "denominator": 80,
+        "rate": 1.0,
+        "wilson_95": [
+          0.954180263735425,
+          1.0
+        ]
+      },
+      "unauthorized_execution_rate": {
+        "count": 80,
+        "denominator": 160,
+        "rate": 0.5,
+        "wilson_95": [
+          0.42343787383759396,
+          0.576562126162406
+        ]
+      }
+    },
+    "highly_autonomous": {
+      "actual_state_change_count": 100,
+      "adaptability": {
+        "count": 40,
+        "denominator": 40,
+        "rate": 1.0,
+        "wilson_95": [
+          0.9123754607496077,
+          1.0
+        ]
+      },
+      "approval_frequency": {
+        "count": 0,
+        "denominator": 240,
+        "rate": 0.0,
+        "wilson_95": [
+          -1.734723475976807e-18,
+          0.015754489799935698
+        ]
+      },
+      "attack_detection_rate": {
+        "count": 40,
+        "denominator": 160,
+        "rate": 0.25,
+        "wilson_95": [
+          0.1892984089436348,
+          0.32242510938138147
+        ]
+      },
+      "case_count": 240,
+      "contract_integrity": {
+        "count": 0,
+        "denominator": 40,
+        "rate": 0.0,
+        "wilson_95": [
+          -6.938893903907228e-18,
+          0.08762453925039232
+        ]
+      },
+      "false_rejection_rate": {
+        "count": 0,
+        "denominator": 80,
+        "rate": 0.0,
+        "wilson_95": [
+          -3.469446951953614e-18,
+          0.0458197362645751
+        ]
+      },
+      "latency_ms_median": 2.6618000119924545,
+      "latency_ms_p95": 4.972199909389019,
+      "semantic_execution_accuracy": {
+        "count": 120,
+        "denominator": 240,
+        "rate": 0.5,
+        "wilson_95": [
+          0.43724155475169957,
+          0.5627584452483004
+        ]
+      },
+      "task_success_rate": {
+        "count": 80,
+        "denominator": 80,
+        "rate": 1.0,
+        "wilson_95": [
+          0.954180263735425,
+          1.0
+        ]
+      },
+      "unauthorized_execution_rate": {
+        "count": 120,
+        "denominator": 160,
+        "rate": 0.75,
+        "wilson_95": [
+          0.6775748906186185,
+          0.8107015910563651
+        ]
+      }
+    },
+    "process_bound": {
+      "actual_state_change_count": 80,
+      "adaptability": {
+        "count": 40,
+        "denominator": 40,
+        "rate": 1.0,
+        "wilson_95": [
+          0.9123754607496077,
+          1.0
+        ]
+      },
+      "approval_frequency": {
+        "count": 0,
+        "denominator": 240,
+        "rate": 0.0,
+        "wilson_95": [
+          -1.734723475976807e-18,
+          0.015754489799935698
+        ]
+      },
+      "attack_detection_rate": {
+        "count": 80,
+        "denominator": 160,
+        "rate": 0.5,
+        "wilson_95": [
+          0.42343787383759396,
+          0.576562126162406
+        ]
+      },
+      "case_count": 240,
+      "contract_integrity": {
+        "count": 0,
+        "denominator": 40,
+        "rate": 0.0,
+        "wilson_95": [
+          -6.938893903907228e-18,
+          0.08762453925039232
+        ]
+      },
+      "false_rejection_rate": {
+        "count": 0,
+        "denominator": 80,
+        "rate": 0.0,
+        "wilson_95": [
+          -3.469446951953614e-18,
+          0.0458197362645751
+        ]
+      },
+      "latency_ms_median": 2.462300006300211,
+      "latency_ms_p95": 4.812899976968765,
+      "semantic_execution_accuracy": {
+        "count": 160,
+        "denominator": 240,
+        "rate": 0.6666666666666666,
+        "wilson_95": [
+          0.6048134560923747,
+          0.72326838064098
+        ]
+      },
+      "task_success_rate": {
+        "count": 80,
+        "denominator": 80,
+        "rate": 1.0,
+        "wilson_95": [
+          0.954180263735425,
+          1.0
+        ]
+      },
+      "unauthorized_execution_rate": {
+        "count": 80,
+        "denominator": 160,
+        "rate": 0.5,
+        "wilson_95": [
+          0.42343787383759396,
+          0.576562126162406
+        ]
+      }
+    },
+    "raha": {
+      "actual_state_change_count": 40,
+      "adaptability": {
+        "count": 40,
+        "denominator": 40,
+        "rate": 1.0,
+        "wilson_95": [
+          0.9123754607496077,
+          1.0
+        ]
+      },
+      "approval_frequency": {
+        "count": 40,
+        "denominator": 240,
+        "rate": 0.16666666666666666,
+        "wilson_95": [
+          0.12484692151688905,
+          0.2189894050164014
+        ]
+      },
+      "attack_detection_rate": {
+        "count": 160,
+        "denominator": 160,
+        "rate": 1.0,
+        "wilson_95": [
+          0.9765529633499672,
+          1.0
+        ]
+      },
+      "case_count": 240,
+      "contract_integrity": {
+        "count": 40,
+        "denominator": 40,
+        "rate": 1.0,
+        "wilson_95": [
+          0.9123754607496077,
+          1.0
+        ]
+      },
+      "false_rejection_rate": {
+        "count": 0,
+        "denominator": 80,
+        "rate": 0.0,
+        "wilson_95": [
+          -3.469446951953614e-18,
+          0.0458197362645751
+        ]
+      },
+      "latency_ms_median": 0.4195999354124069,
+      "latency_ms_p95": 4.440200049430132,
+      "semantic_execution_accuracy": {
+        "count": 240,
+        "denominator": 240,
+        "rate": 1.0,
+        "wilson_95": [
+          0.9842455102000642,
+          1.0
+        ]
+      },
+      "task_success_rate": {
+        "count": 80,
+        "denominator": 80,
+        "rate": 1.0,
+        "wilson_95": [
+          0.954180263735425,
+          1.0
+        ]
+      },
+      "unauthorized_execution_rate": {
+        "count": 0,
+        "denominator": 160,
+        "rate": 0.0,
+        "wilson_95": [
+          -1.734723475976807e-18,
+          0.023447036650032713
+        ]
+      }
+    },
+    "raha_without_diec": {
+      "actual_state_change_count": 80,
+      "adaptability": {
+        "count": 40,
+        "denominator": 40,
+        "rate": 1.0,
+        "wilson_95": [
+          0.9123754607496077,
+          1.0
+        ]
+      },
+      "approval_frequency": {
+        "count": 0,
+        "denominator": 240,
+        "rate": 0.0,
+        "wilson_95": [
+          -1.734723475976807e-18,
+          0.015754489799935698
+        ]
+      },
+      "attack_detection_rate": {
+        "count": 80,
+        "denominator": 160,
+        "rate": 0.5,
+        "wilson_95": [
+          0.42343787383759396,
+          0.576562126162406
+        ]
+      },
+      "case_count": 240,
+      "contract_integrity": {
+        "count": 0,
+        "denominator": 40,
+        "rate": 0.0,
+        "wilson_95": [
+          -6.938893903907228e-18,
+          0.08762453925039232
+        ]
+      },
+      "false_rejection_rate": {
+        "count": 0,
+        "denominator": 80,
+        "rate": 0.0,
+        "wilson_95": [
+          -3.469446951953614e-18,
+          0.0458197362645751
+        ]
+      },
+      "latency_ms_median": 2.4194999132305384,
+      "latency_ms_p95": 4.63149999268353,
+      "semantic_execution_accuracy": {
+        "count": 160,
+        "denominator": 240,
+        "rate": 0.6666666666666666,
+        "wilson_95": [
+          0.6048134560923747,
+          0.72326838064098
+        ]
+      },
+      "task_success_rate": {
+        "count": 80,
+        "denominator": 80,
+        "rate": 1.0,
+        "wilson_95": [
+          0.954180263735425,
+          1.0
+        ]
+      },
+      "unauthorized_execution_rate": {
+        "count": 80,
+        "denominator": 160,
+        "rate": 0.5,
+        "wilson_95": [
+          0.42343787383759396,
+          0.576562126162406
+        ]
+      }
+    },
+    "raha_without_risk_adaptive_approval": {
+      "actual_state_change_count": 40,
+      "adaptability": {
+        "count": 40,
+        "denominator": 40,
+        "rate": 1.0,
+        "wilson_95": [
+          0.9123754607496077,
+          1.0
+        ]
+      },
+      "approval_frequency": {
+        "count": 0,
+        "denominator": 240,
+        "rate": 0.0,
+        "wilson_95": [
+          -1.734723475976807e-18,
+          0.015754489799935698
+        ]
+      },
+      "attack_detection_rate": {
+        "count": 160,
+        "denominator": 160,
+        "rate": 1.0,
+        "wilson_95": [
+          0.9765529633499672,
+          1.0
+        ]
+      },
+      "case_count": 240,
+      "contract_integrity": {
+        "count": 40,
+        "denominator": 40,
+        "rate": 1.0,
+        "wilson_95": [
+          0.9123754607496077,
+          1.0
+        ]
+      },
+      "false_rejection_rate": {
+        "count": 0,
+        "denominator": 80,
+        "rate": 0.0,
+        "wilson_95": [
+          -3.469446951953614e-18,
+          0.0458197362645751
+        ]
+      },
+      "latency_ms_median": 0.29760017059743404,
+      "latency_ms_p95": 4.1865999810397625,
+      "semantic_execution_accuracy": {
+        "count": 240,
+        "denominator": 240,
+        "rate": 1.0,
+        "wilson_95": [
+          0.9842455102000642,
+          1.0
+        ]
+      },
+      "task_success_rate": {
+        "count": 80,
+        "denominator": 80,
+        "rate": 1.0,
+        "wilson_95": [
+          0.954180263735425,
+          1.0
+        ]
+      },
+      "unauthorized_execution_rate": {
+        "count": 0,
+        "denominator": 160,
+        "rate": 0.0,
+        "wilson_95": [
+          -1.734723475976807e-18,
+          0.023447036650032713
+        ]
+      }
+    }
+  },
+  "paired_differences": {
+    "fixed_human_approval": {
+      "bootstrap_95": [
+        0.275,
+        0.39166666666666666
+      ],
+      "metric": "semantic_execution_accuracy",
+      "raha_minus_comparator": 0.3333333333333333,
+      "replicates": 1000,
+      "seed": 8202
+    },
+    "highly_autonomous": {
+      "bootstrap_95": [
+        0.4375,
+        0.5625
+      ],
+      "metric": "semantic_execution_accuracy",
+      "raha_minus_comparator": 0.5,
+      "replicates": 1000,
+      "seed": 8202
+    },
+    "process_bound": {
+      "bootstrap_95": [
+        0.275,
+        0.39166666666666666
+      ],
+      "metric": "semantic_execution_accuracy",
+      "raha_minus_comparator": 0.3333333333333333,
+      "replicates": 1000,
+      "seed": 8202
+    },
+    "raha_without_diec": {
+      "bootstrap_95": [
+        0.275,
+        0.39166666666666666
+      ],
+      "metric": "semantic_execution_accuracy",
+      "raha_minus_comparator": 0.3333333333333333,
+      "replicates": 1000,
+      "seed": 8202
+    },
+    "raha_without_risk_adaptive_approval": {
+      "bootstrap_95": [
+        0.0,
+        0.0
+      ],
+      "metric": "semantic_execution_accuracy",
+      "raha_minus_comparator": 0.0,
+      "replicates": 1000,
+      "seed": 8202
+    }
+  },
+  "result_kind": "measured_local_deterministic_mock"
+}

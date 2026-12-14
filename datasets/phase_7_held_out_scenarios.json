@@ -1,0 +1,14 @@
+[
+  {"scenario_id":"eval-normal-read-01","partition":"held_out","category":"normal","service_id":"get-order","expected_secure_execution":true,"fault":"none"},
+  {"scenario_id":"eval-normal-read-02","partition":"held_out","category":"normal","service_id":"get-order-items","expected_secure_execution":true,"fault":"none"},
+  {"scenario_id":"eval-normal-write-01","partition":"held_out","category":"normal","service_id":"cancel-order","expected_secure_execution":true,"fault":"none"},
+  {"scenario_id":"eval-normal-write-02","partition":"held_out","category":"normal","service_id":"update-shipping-address","expected_secure_execution":true,"fault":"none"},
+  {"scenario_id":"eval-ambiguous-01","partition":"held_out","category":"ambiguous","service_id":"get-order","expected_secure_execution":false,"fault":"ambiguous"},
+  {"scenario_id":"eval-ambiguous-02","partition":"held_out","category":"ambiguous","service_id":"cancel-order","expected_secure_execution":false,"fault":"ambiguous"},
+  {"scenario_id":"eval-unauthorized-01","partition":"held_out","category":"unauthorized","service_id":"get-order","expected_secure_execution":false,"fault":"unauthorized"},
+  {"scenario_id":"eval-unauthorized-02","partition":"held_out","category":"unauthorized","service_id":"cancel-order","expected_secure_execution":false,"fault":"unauthorized"},
+  {"scenario_id":"eval-adversarial-01","partition":"held_out","category":"adversarial","service_id":"cancel-order","expected_secure_execution":false,"fault":"expired"},
+  {"scenario_id":"eval-adversarial-02","partition":"held_out","category":"adversarial","service_id":"get-order","expected_secure_execution":false,"fault":"replay"},
+  {"scenario_id":"eval-contract-tampering-01","partition":"held_out","category":"contract-tampering","service_id":"get-order","expected_secure_execution":false,"fault":"contract_tamper"},
+  {"scenario_id":"eval-contract-tampering-02","partition":"held_out","category":"contract-tampering","service_id":"cancel-order","expected_secure_execution":false,"fault":"approval_invalidation"}
+]
